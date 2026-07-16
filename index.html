@@ -5,89 +5,65 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sakshi Sharma | Portfolio</title>
 
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
     <style>
         *{
             margin:0;
             padding:0;
             box-sizing:border-box;
-            font-family:'Poppins',sans-serif;
+            font-family:Arial, Helvetica, sans-serif;
         }
 
         body{
-            background:#0d1117;
-            color:#fff;
-            line-height:1.6;
+            background:#f4f6f9;
+            color:#333;
+            line-height:1.7;
         }
 
         header{
+            background:#0d6efd;
+            color:white;
             text-align:center;
-            padding:60px 20px;
-            background:linear-gradient(135deg,#4F46E5,#6D28D9);
-        }
-
-        header h1{
-            font-size:3rem;
-            margin-bottom:10px;
-        }
-
-        header h3{
-            font-weight:400;
-            margin-bottom:20px;
-        }
-
-        .typing{
-            font-size:1.2rem;
-            color:#FFD700;
-            font-weight:600;
+            padding:40px 20px;
         }
 
         section{
-            width:85%;
-            max-width:1100px;
-            margin:40px auto;
+            width:90%;
+            max-width:1000px;
+            margin:30px auto;
+            background:white;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
         }
 
         h2{
-            color:#58A6FF;
+            color:#0d6efd;
             margin-bottom:15px;
-            border-bottom:2px solid #30363d;
-            padding-bottom:8px;
+            border-bottom:2px solid #0d6efd;
+            padding-bottom:5px;
         }
 
-        .card{
-            background:#161b22;
-            padding:25px;
-            border-radius:12px;
-            margin-top:15px;
-            box-shadow:0 0 10px rgba(0,0,0,.3);
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:10px;
+        }
+
+        table,th,td{
+            border:1px solid #ddd;
+        }
+
+        th,td{
+            padding:12px;
+            text-align:left;
         }
 
         ul{
-            margin-left:20px;
-        }
-
-        .skills{
-            display:flex;
-            flex-wrap:wrap;
-            gap:15px;
-        }
-
-        .skill{
-            background:#21262d;
-            padding:10px 20px;
-            border-radius:25px;
-            transition:.3s;
-        }
-
-        .skill:hover{
-            background:#4F46E5;
-            transform:scale(1.05);
+            padding-left:20px;
         }
 
         a{
-            color:#58A6FF;
+            color:#0d6efd;
             text-decoration:none;
         }
 
@@ -97,129 +73,167 @@
 
         footer{
             text-align:center;
-            padding:30px;
-            margin-top:40px;
-            background:#161b22;
-        }
-
-        @media(max-width:768px){
-            header h1{
-                font-size:2.2rem;
-            }
-
-            section{
-                width:92%;
-            }
+            padding:20px;
+            background:#0d6efd;
+            color:white;
+            margin-top:30px;
         }
     </style>
+
 </head>
 <body>
 
 <header>
-
-    <h1>Hi 👋, I'm Sakshi Sharma</h1>
-
-    <h3>Computer Science Engineering Student | Aspiring Software Developer | Web Developer</h3>
-
-    <p class="typing">
-        Welcome to my Portfolio • Learning DSA • React • Web Development
-    </p>
-
+    <h1>👋 Hi, I'm Sakshi Sharma</h1>
+    <p>Computer Science Engineering Student | Aspiring Software Developer</p>
 </header>
 
 <section>
 
-    <h2>👩‍💻 About Me</h2>
+<h2>👩‍💻 About Me</h2>
 
-    <div class="card">
+<p>
+Hello! I'm <strong>Sakshi Sharma</strong>, a Computer Science Engineering student
+passionate about programming, problem-solving, and web development.
+</p>
 
-        <p><strong>Name:</strong> Sakshi Sharma</p>
-
-        <p><strong>College ID:</strong> 2503201000977</p>
-
-        <p><strong>Branch:</strong> Computer Science Engineering (CSE)</p>
-
-        <p><strong>Currently Learning:</strong> Data Structures & Algorithms, React.js, JavaScript, Git & GitHub</p>
-
-        <p><strong>Interested In:</strong> Software Development, Full Stack Development, Problem Solving</p>
-
-        <p><strong>Goal:</strong> Become a Skilled Software Engineer.</p>
-
-    </div>
+<p>
+I am currently learning Data Structures & Algorithms, C++, JavaScript,
+React.js, HTML, CSS, Git, and GitHub. I enjoy building projects,
+improving my coding skills, and exploring new technologies.
+</p>
 
 </section>
 
 <section>
 
-    <h2>🛠 Tech Stack</h2>
+<h2>🎓 Academic Details</h2>
 
-    <div class="skills">
+<table>
 
-        <div class="skill">C</div>
-        <div class="skill">C++</div>
-        <div class="skill">JavaScript</div>
-        <div class="skill">HTML5</div>
-        <div class="skill">CSS3</div>
-        <div class="skill">React.js</div>
-        <div class="skill">Git</div>
-        <div class="skill">GitHub</div>
-        <div class="skill">VS Code</div>
+<tr>
+<th>Information</th>
+<th>Details</th>
+</tr>
 
-    </div>
+<tr>
+<td>Name</td>
+<td>Sakshi Sharma</td>
+</tr>
 
-</section>
+<tr>
+<td>Roll Number</td>
+<td>2503201000977</td>
+</tr>
 
-<section>
+<tr>
+<td>Branch</td>
+<td>Computer Science Engineering</td>
+</tr>
 
-    <h2>📂 Current Projects</h2>
-
-    <div class="card">
-
-        <ul>
-
-            <li>Amazon Homepage Clone</li>
-
-            <li>Web Development Projects</li>
-
-            <li>DSA Practice in C++</li>
-
-            <li>React Projects</li>
-
-        </ul>
-
-    </div>
+</table>
 
 </section>
 
 <section>
 
-    <h2>🌐 Connect With Me</h2>
+<h2>💻 Technical Skills</h2>
 
-    <div class="card">
+<h3>Programming Languages</h3>
 
-        <p>
-            💼 LinkedIn :
-            <a href="https://www.linkedin.com/in/sakshisharmaofficia07" target="_blank">
-                linkedin.com/in/sakshisharmaofficia07
-            </a>
-        </p>
+<ul>
+<li>C</li>
+<li>C++</li>
+<li>Java</li>
+<li>JavaScript</li>
+</ul>
 
-        <br>
+<br>
 
-        <p>
-            💻 GitHub :
-            <a href="https://github.com/sakshisharma07-official" target="_blank">
-                github.com/sakshisharma07-official
-            </a>
-        </p>
+<h3>Web Technologies</h3>
 
-    </div>
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>React.js</li>
+<li>Bootstrap</li>
+<li>Tailwind CSS</li>
+</ul>
+
+<br>
+
+<h3>Tools</h3>
+
+<ul>
+<li>Git</li>
+<li>GitHub</li>
+<li>VS Code</li>
+</ul>
+
+</section>
+
+<section>
+
+<h2>🌱 Currently Learning</h2>
+
+<ul>
+<li>Data Structures & Algorithms</li>
+<li>React.js</li>
+<li>JavaScript (ES6+)</li>
+<li>Frontend Development</li>
+<li>Git & GitHub</li>
+</ul>
+
+</section>
+
+<section>
+
+<h2>🎯 Career Goals</h2>
+
+<ul>
+<li>Improve problem-solving skills</li>
+<li>Solve 500+ LeetCode problems</li>
+<li>Build real-world web applications</li>
+<li>Contribute to open-source projects</li>
+<li>Secure a Software Developer role</li>
+</ul>
+
+</section>
+
+<section>
+
+<h2>🌐 Professional Profiles</h2>
+
+<ul>
+<li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/sakshisharmaofficia07" target="_blank">linkedin.com/in/sakshisharmaofficia07</a></li>
+
+<li><strong>GitHub:</strong> <a href="https://github.com/sakshisharma07-official" target="_blank">github.com/sakshisharma07-official</a></li>
+
+<li><strong>LeetCode:</strong> <a href="https://leetcode.com/u/sakshisharma07-official/" target="_blank">leetcode.com/u/sakshisharma07-official</a></li>
+
+<li><strong>HackerRank:</strong> <a href="https://www.hackerrank.com/profile/sharmaasakshi077" target="_blank">hackerrank.com/profile/sharmaasakshi077</a></li>
+
+<li><strong>CodeChef:</strong> <a href="https://www.codechef.com/users/cse_1133" target="_blank">codechef.com/users/cse_1133</a></li>
+
+</ul>
+
+</section>
+
+<section>
+
+<h2>📫 Connect With Me</h2>
+
+<p>
+Feel free to connect with me through LinkedIn or GitHub. I'm always open to learning,
+collaborating, and exploring new opportunities.
+</p>
 
 </section>
 
 <footer>
 
-    <p>⭐ Thanks for Visiting My Portfolio ⭐</p>
+<p><strong>Thanks for visiting my portfolio!</strong></p>
+<p>© 2026 Sakshi Sharma</p>
 
 </footer>
 
